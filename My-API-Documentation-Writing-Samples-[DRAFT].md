@@ -24,4 +24,50 @@ As a developer using the Stripe API, you can:
 - Check balance on a credit card
 - ...(pick a few examples if you want, but one functionality is enough for now)
 
+### Balance
+You can use the balance request to find out what's the amount available on a credit card. 
+
+`GET` operation is possible only for this request!  
+Endpoint for this operation: 
+
+ **`{{baseUrl}}/v1/balance`**
+
+#### Responses
+
+Responses will return standard codes.
+
+Response Code `200: OK`
+
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "cad",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "connect_reserved": [
+        {
+            "amount": 0,
+            "currency": "cad"
+        }
+    ],
+    "livemode": true,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "cad",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
+#### Parameters
+
+parameter1 (this is the information in tables about key value pairs)
 
